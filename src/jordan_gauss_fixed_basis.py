@@ -84,4 +84,5 @@ def jordan_gauss_with_fixed_basis(
         else:
             return None
 
-    return solution, A
+    final_matrix_trimmed = A[:r]
+    return solution, final_matrix_trimmed
